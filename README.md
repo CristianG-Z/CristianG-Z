@@ -11,9 +11,11 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-## Estadísticas de GitHub
+## Mis asignaturas
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=CristianG-Z&show_icons=true&theme=github_dark&hide_border=true&locale=es)
-
-![Lenguajes más utilizados](https://github-readme-stats.vercel.app/api/top-langs/?username=CristianG-Z&layout=compact&theme=github_dark&hide_border=true&locale=es)
-
+- [Programación](https://github.com/CristianG-Z/Programacion)
+- [Fundamentos de Programación](https://github.com/CristianG-Z/Fundamentos-de-programacion)
+- [Lenguaje de Marcas](https://github.com/CristianG-Z/Lenguaje-de-marcas)
+- [Bases de Datos](https://github.com/CristianG-Z/Bases-de-datos)
+- [Sistemas Informáticos](https://github.com/CristianG-Z/Sistemas-Informaticos)
+- [Entornos de Desarrollo](https://github.com/CristianG-Z/Entornos-de-desarrollo)
