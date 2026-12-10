@@ -1,6 +1,6 @@
-# Cristian | Desarrollador en formación
+# Espacio personal de estudio
 
-Estudiante de 1.º de Desarrollo de Aplicaciones Multiplataforma (DAM).
+Repositorio de uso personal para organizar mis apuntes, ejercicios y prácticas de DAM.
 
 ## Tecnologías
 
@@ -22,6 +22,5 @@ Estudiante de 1.º de Desarrollo de Aplicaciones Multiplataforma (DAM).
 
 ## Formación
 
-Actualmente aprendiendo programación orientada a objetos, desarrollo web, bases de datos y control de versiones.
+Espacio dedicado a mi aprendizaje y organización académica.
 
-[Fundamentos de Programación](https://github.com/CristianG-Z/Fundamentos-de-programacion)
